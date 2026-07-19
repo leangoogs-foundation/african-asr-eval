@@ -1,0 +1,39 @@
+# Secrets. Never commit these.
+.env
+*.key
+
+# Audio. Never commit customer audio to a public repo.
+# This line is a safety rail, not a convenience.
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+audio/
+data/audio/
+conditions/
+
+# Customer work. Confidential by contract.
+customers/
+audits/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights and caches
+*.pt
+*.bin
+*.safetensors
+.cache/
+models/
+
+# Outputs that get regenerated
+results/raw/
+*.log
+.DS_Store

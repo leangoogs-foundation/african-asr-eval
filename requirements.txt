@@ -1,0 +1,19 @@
+# Paper 1
+tiktoken>=0.7.0
+transformers>=4.44.0
+sentencepiece>=0.2.0
+datasets>=2.20.0
+
+# Paper 2
+jiwer>=3.0.4
+openai-whisper>=20240930
+torch>=2.0.0
+torchaudio>=2.0.0
+soundfile>=0.12.1
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Shared
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
